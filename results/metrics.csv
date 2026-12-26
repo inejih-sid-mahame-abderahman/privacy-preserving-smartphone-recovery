@@ -1,0 +1,25 @@
+target,model,metric,value
+next_observed,Linear regression,MAE,0.871728
+next_observed,Last position,MAE,1.219559
+next_observed,Constant velocity,MAE,1.152497
+true_position,Linear regression,MAE,0.762922
+true_position,Last position,MAE,1.144036
+true_position,Constant velocity,MAE,1.06747
+next_observed,Linear regression,RMSE,1.1481
+next_observed,Last position,RMSE,1.624422
+next_observed,Constant velocity,RMSE,1.539977
+true_position,Linear regression,RMSE,1.03218
+true_position,Last position,RMSE,1.54512
+true_position,Constant velocity,RMSE,1.46278
+next_observed,Linear regression,Mean position error,1.368009
+next_observed,Last position,Mean position error,1.928451
+next_observed,Constant velocity,Mean position error,1.804854
+true_position,Linear regression,Mean position error,1.200238
+true_position,Last position,Mean position error,1.808626
+true_position,Constant velocity,Mean position error,1.676893
+next_observed,Linear regression,Median position error,1.220898
+next_observed,Last position,Median position error,1.675026
+next_observed,Constant velocity,Median position error,1.570828
+true_position,Linear regression,Median position error,1.036719
+true_position,Last position,Median position error,1.565635
+true_position,Constant velocity,Median position error,1.422303

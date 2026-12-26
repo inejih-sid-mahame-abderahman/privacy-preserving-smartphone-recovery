@@ -1,0 +1,6 @@
+setting,noise std,missing rate,test examples,RMSE Linear regression,RMSE Last position,RMSE Constant velocity
+baseline setting,0.5,0.3,1931,1.1481,1.624422,1.539977
+more noise,1.5,0.3,1931,2.50943,2.561272,4.320836
+much more noise,3.0,0.3,1931,4.158294,4.447832,8.58036
+sparser,0.5,0.6,1060,1.839057,2.758512,2.352413
+very sparse,0.5,0.8,472,3.405435,4.738505,3.835405
